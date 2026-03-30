@@ -1,12 +1,12 @@
 # Thinq — Think out loud
 
-Text-only social network. Built with Next.js 14 + Firebase Data Connect (PostgreSQL).
+Text-only social network. Built with Next.js 14 + Supbase (PostgreSQL).
 
 ---
 
 ## Stack
 - **Framework**: Next.js 14 (App Router)
-- **Database**: Firebase Data Connect (PostgreSQL via Cloud SQL)
+- **Database**: Supbase (PostgreSQL via Cloud SQL)
 - **Auth**: Firebase Auth
 - **State**: Zustand
 - **Styling**: Tailwind CSS
